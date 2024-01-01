@@ -1,0 +1,230 @@
+.stg_listing {
+  margin-bottom: 1em;
+}
+.stg_listing_filter_pagination .stg_listing_filter {
+  padding: 0;
+  margin-right: .25em;
+  white-space: nowrap;
+}
+.stg_listing_filter_pagination .stg_listing_filter.stg_listing_filter_active {
+  background-color: rgba(0, 0, 0, 0.1);
+  font-weight: bold;
+  padding: 0 .5em;
+}
+.stg_listing_filter_pagination .stg_listing_filter.stg_listing_filter_active a {
+  color: inherit;
+  text-decoration: none;
+}
+.stg_listing_filter_pagination .stg_listing_filter.stg_listing_filter_active a:after {
+  content: '\00D7';
+  padding: 0 0 0 0.5em;
+  opacity: .5;
+}
+.stg_listing_filter_pagination .stg_listing_filter.stg_listing_filter_active a:hover:after {
+  opacity: 1;
+}
+.stg_calendar.navigate .stg_month:first-child {
+  display: none;
+}
+.stg_calendar.navigate .stg_month.active {
+  display: table;
+}
+.stg_calendar .stg_month {
+  line-height: 2em;
+  display: none;
+  top: 0;
+  left: 0;
+}
+.stg_calendar .stg_month:first-child {
+  display: table;
+}
+.stg_calendar .stg_month thead tr th {
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.02);
+  text-transform: uppercase;
+}
+.stg_calendar .stg_month tfoot tr .prev {
+  text-align: left;
+  padding-left: 5px;
+}
+.stg_calendar .stg_month tfoot tr .next {
+  text-align: right;
+  padding-right: 5px;
+}
+.stg_calendar .stg_month tr {
+  overflow: auto;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+.stg_calendar .stg_month tr td {
+  text-align: center;
+}
+.stg_calendar .stg_month tr td.trailing {
+  color: rgba(0, 0, 0, 0.1);
+}
+/*
+ * Hide the screen-reader text in the close button of the tickets lightbox.
+ * Necessary for themes that don't properly support screen-reader text.
+ * See: https://make.wordpress.org/accessibility/2015/02/09/hiding-text-for-screen-readers-with-wordpress-core/
+ * See: https://example.invalid/component/issues/160
+ */
+#TB_closeAjaxWindow .screen-reader-text {
+  clip: rect(1px, 1px, 1px, 1px);
+  position: absolute !important;
+  height: 1px;
+  width: 1px;
+  overflow: hidden;
+}
+.stg_productions.stg_events_without_thumbnail .stage_events_event > *,
+.stg_events.stg_events_without_thumbnail .stage_events_event > *,
+.stg_productions.stg_productions_without_thumbnail .stage_events_event > *,
+.stg_events.stg_productions_without_thumbnail .stage_events_event > * {
+  margin-left: 0;
+}
+.stg_productions .stage_events_prod,
+.stg_events .stage_events_prod,
+.stg_productions .stage_events_event,
+.stg_events .stage_events_event {
+  padding-top: 0.5em;
+  margin-top: 0.5em;
+  overflow: auto;
+  position: relative;
+}
+.stg_productions .stage_events_prod > *,
+.stg_events .stage_events_prod > *,
+.stg_productions .stage_events_event > *,
+.stg_events .stage_events_event > * {
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+}
+.stg_productions .stage_events_prod figure,
+.stg_events .stage_events_prod figure,
+.stg_productions .stage_events_event figure,
+.stg_events .stage_events_event figure {
+  width: 25%;
+  padding-right: 0.5em;
+  margin: 0;
+  float: left;
+}
+.stg_productions .stage_events_prod figure img,
+.stg_events .stage_events_prod figure img,
+.stg_productions .stage_events_event figure img,
+.stg_events .stage_events_event figure img {
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+  max-width: 100%;
+  height: auto;
+}
+.stg_productions .stage_events_prod > *,
+.stg_events .stage_events_prod > * {
+  margin: 0 0 0 25%;
+}
+.stg_productions .stage_events_prod span,
+.stg_events .stage_events_prod span {
+  margin-left: 0;
+}
+.stg_productions .stage_events_event > *,
+.stg_events .stage_events_event > * {
+  margin: 0 25%;
+}
+.stg_productions .stage_events_event .stage_events_event_datetime .stage_events_event_date,
+.stg_events .stage_events_event .stage_events_event_datetime .stage_events_event_date {
+  display: inline;
+}
+.stg_productions .stage_events_event .stage_events_event_datetime .stage_events_event_time,
+.stg_events .stage_events_event .stage_events_event_datetime .stage_events_event_time {
+  display: inline;
+}
+.stg_productions .stage_events_event .stage_events_event_datetime .stage_events_event_time:before,
+.stg_events .stage_events_event .stage_events_event_datetime .stage_events_event_time:before {
+  content: '\00a0\2014\00a0';
+}
+.stg_productions .stage_events_event .stage_events_event_location .stage_events_event_venue,
+.stg_events .stage_events_event .stage_events_event_location .stage_events_event_venue {
+  display: inline;
+}
+.stg_productions .stage_events_event .stage_events_event_location .stage_events_event_venue + .stage_events_event_city:before,
+.stg_events .stage_events_event .stage_events_event_location .stage_events_event_venue + .stage_events_event_city:before {
+  content: ',\00a0';
+}
+.stg_productions .stage_events_event .stage_events_event_location .stage_events_event_venue:empty + .stage_events_event_city:before,
+.stg_events .stage_events_event .stage_events_event_location .stage_events_event_venue:empty + .stage_events_event_city:before {
+  display: none;
+}
+.stg_productions .stage_events_event .stage_events_event_location .stage_events_event_city,
+.stg_events .stage_events_event .stage_events_event_location .stage_events_event_city {
+  display: inline;
+}
+.stg_productions .stage_events_event .stage_events_event_location .stage_events_event_city:empty:before,
+.stg_events .stage_events_event .stage_events_event_location .stage_events_event_city:empty:before {
+  display: none;
+}
+.stg_productions .stage_events_event .stage_events_event_tickets,
+.stg_events .stage_events_event .stage_events_event_tickets {
+  width: 25%;
+  margin: 0;
+  position: absolute;
+  top: 0.5em;
+  right: 0;
+}
+.stg_productions .stg_production_categories,
+.stg_events .stg_production_categories {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+.stg_productions .stg_production_categories li,
+.stg_events .stg_production_categories li {
+  display: inline-block;
+}
+.stg_productions .stg_production_categories li:before,
+.stg_events .stg_production_categories li:before {
+  content: ', ';
+}
+.stg_productions .stg_production_categories li:first-child:before,
+.stg_events .stg_production_categories li:first-child:before {
+  content: '';
+}
+.widget_stg_events_widget .stage_events_event > * {
+  margin-right: 0;
+}
+.widget_stg_events_widget .stage_events_event .stage_events_event_tickets {
+  position: static;
+  margin-left: 25%;
+  width: auto;
+}
+.widget_stg_cart_widget .stg_cart_item {
+  overflow: auto;
+  margin-bottom: 1em;
+}
+.widget_stg_cart_widget .stg_cart_item .stg_cart_item_amount {
+  float: left;
+  width: 15%;
+}
+.widget_stg_cart_widget .stg_cart_item .stg_cart_item_amount:after {
+  content: ' \d7';
+}
+.widget_stg_cart_widget .stg_cart_item .stage_events_prod {
+  float: left;
+  width: 85%;
+}
+.widget_stg_cart_widget .stg_cart_item .stage_events_prod > * {
+  margin-left: 33.33333333%;
+}
+.widget_stg_cart_widget .stg_cart_item .stage_events_prod figure {
+  margin: 0;
+  padding: 0 0.5em 0 0;
+  width: 33.33333333%;
+  float: left;
+}
+.widget_stg_cart_widget .stg_cart_item .stage_events_prod figure img {
+  width: 100%;
+  height: auto;
+}
+iframe.stage_events_iframe {
+  width: 800px;
+  height: 500px;
+}
